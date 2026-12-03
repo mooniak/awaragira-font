@@ -1,0 +1,105 @@
+{
+  "id": "awaragira",
+  "family": "Awaragira",
+  "scripts": [
+    "Sinh"
+  ],
+  "version": "0.500",
+  "channel": "canary",
+  "commit": "f7fd5de6d77f8b865ebbabc592b2605680f4e4bd",
+  "commit_short": "f7fd5de",
+  "ref_name": "dev",
+  "repository": "mooniak/awaragira-font",
+  "run_url": "https://github.com/mooniak/awaragira-font/actions/runs/47044174036",
+  "actor": "pathumego",
+  "generated_at": "2026-12-03T05:40:47Z",
+  "qa": {
+    "profile": "mooniak",
+    "verdict": "fail",
+    "pass_rate": 72,
+    "counts": {
+      "FAIL": 1,
+      "WARN": 16,
+      "SKIP": 49,
+      "INFO": 13,
+      "PASS": 79
+    },
+    "total_checks": 158
+  },
+  "stage": {
+    "n": 10,
+    "name": "Long tail and polish",
+    "cumulative": 110,
+    "total": 110,
+    "gate_met": true,
+    "kernel_checkable_complete": true,
+    "kernel_complete": null,
+    "unverified_kernel_entries": [
+      "classic-conjuncts",
+      "conjunct-i-forms",
+      "ksha",
+      "rakaransaya",
+      "repaya",
+      "yansaya"
+    ]
+  },
+  "files": [
+    {
+      "path": "fonts/otf/AwaragiraCANARY-Regular.otf",
+      "format": "otf",
+      "bytes": 66868,
+      "sha256": "445ebdea553ab568d5681ccbc520cab3156755569915e9c644f9049d5d1f7941",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/ttf/AwaragiraCANARY-Regular.ttf",
+      "format": "ttf",
+      "bytes": 221960,
+      "sha256": "38913db3eb6b213d49c45c0af7b25754d88136f1ff5460aef54285164794a29f",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/webfonts/AwaragiraCANARY-Regular.woff2",
+      "format": "woff2",
+      "bytes": 60376,
+      "sha256": "f64700098e6b2a47c36eb456092e443eb380796107d00f5938553e20e25870b3",
+      "style": "Regular",
+      "kind": "static"
+    }
+  ],
+  "proof_gate": {
+    "stage": 10,
+    "gated": true,
+    "shown": [
+      "classical-texts",
+      "conjuncts",
+      "devanagari-pangram",
+      "display-strings",
+      "indo-arabic-numerals",
+      "kern-pairs",
+      "libreoffice-ui-strings",
+      "marks",
+      "mixed-script",
+      "multiscript",
+      "numerals",
+      "ot-features",
+      "pali-and-sanskrit-words",
+      "prose",
+      "punctuation",
+      "rakar",
+      "shape-groups",
+      "signs-combinations",
+      "sinhala-alphabet",
+      "sinhala-pangram",
+      "spacing_strings",
+      "structured-texts",
+      "tamil-pangram",
+      "test-texts-stages"
+    ],
+    "withheld": [],
+    "missing_for_next": [],
+    "scripts": []
+  }
+}
